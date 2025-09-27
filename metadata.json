@@ -1,0 +1,5 @@
+{
+  "name": "Deepfake Video Detector",
+  "description": "An application to analyze video files for deepfake characteristics. Upload a video to receive a frame-by-frame analysis and a determination of whether the content is likely real or fake.",
+  "requestFramePermissions": []
+}
